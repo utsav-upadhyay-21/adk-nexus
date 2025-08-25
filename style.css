@@ -1,0 +1,83 @@
+/* ----------------- Session List ----------------- */
+.session-item {
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 4px 0;
+  cursor: pointer;
+  display: block;
+  color: inherit !important;
+  text-decoration: none !important;
+  flex: 1;
+  transition: all 0.2s ease-in-out;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.session-item:hover {
+  background: linear-gradient(90deg, #ff6b6b, #ff4b4b);
+  color: #fff !important;
+  transform: translateX(3px);
+}
+
+#current_session {
+  background: linear-gradient(90deg, #912b2bb6, #5e1a1ab6);
+  color: #fff !important;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.session-item sup {
+  color: rgb(180, 180, 180);
+  font-size: 0.75rem;
+}
+
+/* ----------------- Icons ----------------- */
+.bin-icon {
+  padding: 4px;
+  border-radius: 6px;
+  transition: background 0.2s ease-in-out;
+}
+
+.bin-icon:hover {
+  background-color: rgba(255, 75, 75, 0.15);
+}
+
+/* ----------------- Footer ----------------- */
+div[data-testid="stBottomBlockContainer"] {
+  padding: 1rem 1rem 2rem;
+  text-align: center;
+}
+
+div[data-testid="stBottomBlockContainer"]::after {
+  content: "Made By LohaGang";
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #888;
+  display: block;
+  margin-top: 6px;
+  opacity: 0.9;
+}
+
+/* ----------------- Chat Enhancements ----------------- */
+.stChatMessage {
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 6px 0;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.stChatMessage[data-testid="stChatMessageUser"] {
+  background: #ffefef;
+  border: 1px solid #ffb3b3;
+}
+
+.stChatMessage[data-testid="stChatMessageAssistant"] {
+  background: #f5f7fb;
+  border: 1px solid #dce3f0;
+}
+
+/* ----------------- Hide chat input when agent is running ----------------- */
+.stApp[data-teststate=running] .stChatInput textarea,
+.stApp[data-test-script-state=running] .stChatInput textarea {
+  display: none;
+}
