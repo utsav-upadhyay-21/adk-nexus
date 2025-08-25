@@ -3,9 +3,9 @@
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.47.0-red.svg)](https://www.streamlit.io/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-![ADK Nexus Demo](./public/ADK-Nexus-Demo.gif)
+
+
 
 A turnkey, open-source Streamlit chatbot interface designed for seamless integration with agents deployed on Google Cloud's Vertex AI Agent Engine. This project empowers developers to effortlessly connect their custom agents, deploy them, and share them with the world.
 
@@ -16,12 +16,6 @@ A turnkey, open-source Streamlit chatbot interface designed for seamless integra
 *   **Customizable:** Easily extend and customize the chatbot's appearance and functionality.
 *   **Secure Authentication:** Straightforward setup for Google Cloud authentication using service accounts.
 *   **Cloud Agnostic Deployment:** Deploy with ease to Streamlit Cloud or any other preferred platform.
-
-## ⚡ Instantly Test Your Agent
-To see how your agent performs right now, use our hosted version here: [adk-nexus.dev.iomechs.com](http://adk-nexus.dev.iomechs.com). A modal will prompt for your agent's credentials.
-
-## ▶️ Video Tutorial
-[![Watch the video](https://img.youtube.com/vi/y7damsm8Qos/maxresdefault.jpg)](https://youtu.be/y7damsm8Qos)
 
 
 ## 🚀 Getting Started
@@ -129,39 +123,3 @@ Your chatbot should now be running locally!
 Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
 
 If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-
-1.  Fork the Project
-2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4.  Push to the Branch (`git push origin feature/AmazingFeature`)
-5.  Open a Pull Request
-
-## 🏢 About IOMechs
-
-This open-source project is proudly maintained by IOMechs. We specialize in creating intelligent automation and AI-powered solutions to drive business efficiency and innovation.
-
-For inquiries about AI Automation or custom AI-Powered Solutions, please reach out to us at [info@iomechs.com](mailto:info@iomechs.com).
-
-## 📄 License
-
-MIT License
-
-Copyright © 2025 [IOMechs](https://iomechs.com)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
